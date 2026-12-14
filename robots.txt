@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://herdtaretort.github.io/fallout-new-vegas-save-manager/sitemap.xml
